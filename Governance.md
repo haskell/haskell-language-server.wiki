@@ -46,7 +46,7 @@ The following decisions are special for one reason or another, and in particular
 
 *Spending money from the Opencollective fund*
 
-A proposal to spend money (including in a recurring fashion) from the Opencollective fund must have a comment period of a month before being authorized, and must (as usual) have consensus. 
+A proposal to spend money (including in a recurring fashion) from the [[OpenCollective fund|OpenCollective]] must have a comment period of a month before being authorized, and must (as usual) have consensus. 
 After this, the HF can be asked to release the money when needed. 
 
 *Giving someone repository administrator rights*
