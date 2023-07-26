@@ -8,6 +8,79 @@ For the general meeting the chair should establish an agenda (either in advance 
 
 ## Meeting minutes
 
+## 26/07/2023
+
+Chair: michaelpj
+Attendees: fendor, michaelpj, zubin, elodie, nathan, milky, christiansen
+
+Agenda:
+- Ailrun has access to twitter email account, do we want to take ownership of that email address
+    - Proposal: Add Ailrun to Bitwarden, then they can enter the email and password
+- HSOC project status
+- Zubin update
+- New Release 2.1.0.0
+    - Proposal: Release manager: Fendor
+    - Proposal: Time with next GHC release
+- Release strategy, coordination between HLS and GHC
+- WT plans
+
+Minutes:
+- Going to take over the email address
+    - Fendor to tell david which email address to send bitwarden invite to
+    - Twitter Account: https://twitter.com/IdeHaskell
+- HSOC update
+    - Nathan
+        - 2 PRs in flight
+        - Working on plugin error infrastructure
+        - Merging refine import and explicit import plugins
+        - Blog post is next on the list
+    - Elodie
+        - Fighting the test suite, rogue failing test
+        - Compiler versions are painful
+        - Branch is mostly working
+        - Need to write tests for the main feature
+    - Jana
+        - Working on completions still
+        - Working on a simple parser for cabal files
+            - Would be nice to upstream this
+            - But there was a lot of effort on cabal file parsing that got stuck
+            - Can be cruder, don’t have to care about error messages
+- Zubin update
+    - 9.8 support incoming
+        - Would be nice to get a HLS for the second alpha
+        - Unclear who’s paying for it
+        - Ghcide is in head.hackage
+    - ModuleGraph patch https://github.com/haskell/haskell-language-server/pull/3232
+        - New benchmarks
+        - Discussion with Pepe: no benchmarks regress, unclear what more we can do
+    - Multi-component stuff
+        - This patch may be the last one
+        - Assuming no bugs!
+        - A hie-bios patch too https://github.com/haskell/hie-bios/pull/409
+        - Fendor: create a ticket outlining what we need for everyone to benefit from cabal/hie-bios improvements.
+- Test suite
+    - Zubin would like to work on it
+    - Fendor has a patch to test handlers directly
+    - Harder to deal with commands
+    - Discuss on the issue tracker
+    - Fendor: create a ticket outlining the testsuite imrpovements
+- Next release
+    - Fendor volunteers to be release manager
+    - Ideally 9.4.6
+    - Not 9.8 alpha
+- Release strategy
+    - Users want a HLS release as soon as there is a GHC release
+    - Really: users want binaries as soon as there is a GHC release
+    - Currently we’re restricted because of GHCUp: can’t add binaries for released versions, have to do a new release, which adds much more overhead
+        - If we could lift this restriction it would help a lot
+        - Maybe Zubin could do it
+    - Probably will still need a real release for major versions, but lagging there is more okay
+- GHC version compatibility again
+    - Come on, let’s drop GHC 8.10 already
+- WT plans
+    - Test suite
+    - GHC support
+
 ### 28/06/2023
 
 * Write down the process for this meeting for the next time a new person needs to hold the chair.
