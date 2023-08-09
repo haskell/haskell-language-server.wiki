@@ -11,6 +11,7 @@ For the general meeting the chair should establish an agenda (either in advance 
 ## 26/07/2023
 
 Chair: michaelpj
+
 Attendees: fendor, michaelpj, zubin, elodie, nathan, milky, christiansen
 
 Agenda:
