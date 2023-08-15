@@ -11,6 +11,18 @@ The HF has the keys to the money for security and propriety reasons.
 
 ## Disbursement history
 
+### July 2023
+
+We decided to renew our contract with WT, with a flexible scope of work.
+
+Proposal text:
+
+> We propose to fund WT to work on HLS for 120 hours of work at $65/hr for a total of $7800. There is no fixed scope of work, but we have the following priorities:
+> 
+> - Release management when nobody from the community is available to perform a release.
+> - Performance improvements, especially memory usage reduction
+> - GHC version compatibility work, where not otherwise covered
+
 ### August 2022
 
 We decided to fund Well-Typed primarily to hlpe us with releases and GHC compatibilty.

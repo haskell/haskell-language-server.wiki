@@ -8,6 +8,22 @@ For the general meeting the chair should establish an agenda (either in advance 
 
 ## Meeting minutes
 
+## 09/8/2023
+
+Chair: michaelpj
+Attendees: fendor, michaelpj,nathan, milky
+
+Agenda:
+- Triage
+    - Did triage
+- Release
+    - Had some issues with the release CI
+    - Windows build issue
+    - Probably not going to get the configuration fix up asap unless MPJ gets it done today
+    - Might need to do another release next week if there’s going to be another point release
+    - Will go ahead with the release today
+- Talked about Fendor’s test improvement PR
+
 ## 26/07/2023
 
 Chair: michaelpj
