@@ -8,6 +8,59 @@ For the general meeting the chair should establish an agenda (either in advance 
 
 ## Meeting minutes
 
+## 06/09/2023
+
+Chair: michaelpj
+Attendees: michaelpj, fendor, nathan
+
+Agenda:
+- Triage
+
+Minutes:
+- Did triage
+- Chat situation
+    - Seems like we need to commit to one platform
+    - Maybe let’s at least make a Matrix room and advertise it
+
+## 23/08/2023
+
+Chair: michaelpj
+Attendees: michaelpj, nathan, david, jana
+
+Agenda
+- HSOC project status
+    - Make sure everyone is on track to be done soon, cut off extra work if it’s not feasible
+- Release
+    - What’s going on with the client settings rule?
+
+Minutes:
+- HSOC
+    - Nathan
+        - A few PRs to finish, want to get to benchmarking
+    - Elodie
+        - Mostly there, going to finish off the main PR and make issues for the rest, some comms issues with Zubin
+        - Will write a blog post
+    - Jana
+        - Trying to get the code action POC in a good state
+        - Lots of leftover bugs
+            - Many of them dependent on the parser being in a better state
+        - Subsequent writeup
+        - Would be good to write something about why we have a cabal parser of our own
+- Releases
+    - 9.4.7 should be out today
+    - MPJ almost has the workspace/configuration stuff done
+- MPJ question about client settings
+    - Might need to be the way it is
+- Multi-unit patch
+    - Nearly done
+    - Problems with implicit-hie
+        - Maybe we need to take it over?
+        - Zubin going to take a look
+- .hls directory
+    - Annoying that people will have to gitignore it but seems unavoidable
+        - Should mark it clearly in the release notes
+    - Could maybe put the other caches in there
+
 ## 09/8/2023
 
 Chair: michaelpj
