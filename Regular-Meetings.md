@@ -8,9 +8,63 @@ For the general meeting the chair should establish an agenda (either in advance 
 
 ## Meeting minutes
 
+## 20/09/2023
+Chair: michaelpj
+
+Attendees: michaelpj, nathan, david (left early), fendor, elodie, zubin, profpatsch
+
+Agenda:
+- The chat situation
+- Release CI is broken
+- Release 9.6.3
+
+Minutes:
+- HF business
+   - Secrets
+     - Ailrun has access to add secrets
+     - Fendor will prod to actually do it
+     - Richard Eisenberg is fallback contact, has admin access to bitwarden etc.
+   - OC funds
+     - Make M an admin so we have someone else active
+     - Done!
+- Better GHC API chat
+  - Might need someone to join a WG to talk about this
+- Releases CI
+  - Might be fixed now?
+  - Zubin has a PR for downgrading checkout action to fix something
+  - Could maybe just remove the checkout action if we have to
+  - Macos stuff is broken
+    - Probably simpler to use the GHC nix stuff now
+    - Zubin going to try this out
+  - GHC 9.10 will not build on old debian images any more, so we’ll need to drop some architectures for some versions
+    - Might need to hack the scripts a bit
+- Release for 9.6.3
+  - Zubin is going to do it
+- What’s the deal with ghcup revisions?
+  - Someone needs to implement it
+  - Maybe we could pay for it if it’s not too much work
+  - Zubin is going to chat about it
+- Chat situation
+  - Lets just use a matrix room, MPJ will set up
+- HSOC projects
+  - End of project admin
+  - Elodie
+    - Finishing off some comments
+    - Make issues for stuff that doesn’t get done
+    - GHC patch is still in progress
+  - Nathan is finished, has emailed
+  - Jana is finished
+    - Still have some PRs in flight, not clear what to do with them
+    - Fendor tries to push them over the finish line in the next months
+- Test flakiness
+  - Zubin has done some work on it
+  - A bunch of the func-tests are redundant, Fendor will delete some
+
+
 ## 06/09/2023
 
 Chair: michaelpj
+
 Attendees: michaelpj, fendor, nathan
 
 Agenda:
