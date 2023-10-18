@@ -8,7 +8,24 @@ For the general meeting the chair should establish an agenda (either in advance 
 
 ## Meeting minutes
 
+## 18/10/2023
+
+Chair: fendor
+
+Attendees: Nathan, Elodie
+
+Agenda:
+- Release HLS 2.4.0.0
+- Release HLS 2.3.0.0
+
+Minutes:
+- “Goto dependency definition” is ready for review
+  - https://github.com/haskell/haskell-language-server/pull/3749
+- Releases were not discussed since 
+  We decided to do issue triaging instead
+
 ## 20/09/2023
+
 Chair: michaelpj
 
 Attendees: michaelpj, nathan, david (left early), fendor, elodie, zubin, profpatsch
