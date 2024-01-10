@@ -10,7 +10,7 @@ This document is an attempt to codify the current state of affairs, and the gove
 
 ## Voice and authority
 
-All contributors (defined below in ‘Roles’) to HLS have the right to speak at meetings, voice their opinion on issues, review pull requests, and generally be heardw. 
+All contributors (defined below in ‘Roles’) to HLS have the right to speak at meetings, voice their opinion on issues, review pull requests, and generally be heard. 
 However, in keeping with the “do-ocracy” attitude, more experienced and active contributors will be listened to more, and in some cases will have de-facto authority over parts of the codebase that they primarily maintain.
 
 One way in which this manifests is that turning up is key to being heard. 
@@ -33,7 +33,7 @@ Established contributors can assume they have a good sense of what consensus wil
 Lazy consensus does not mean that contributors can do unpopular things: contributors should still aim to do things that they think consensus would approve of.
 
 Consensus is sought through the following routes:
-- Public discussions on Github
+- Public discussions on GitHub
 - Discussion in public meetings with previously circulated agenda
 
 The following venues are useful for discussion, but will not be used for consensus:
@@ -44,14 +44,14 @@ The following venues are useful for discussion, but will not be used for consens
 
 The following decisions are special for one reason or another, and in particular require explicit (not lazy) consensus.
 
-*Spending money from the Opencollective fund*
+*Spending money from the OpenCollective fund*
 
 A proposal to spend money (including in a recurring fashion) from the [[OpenCollective fund|OpenCollective]] must have a comment period of a month before being authorized, and must (as usual) have consensus. 
 After this, the HF can be asked to release the money when needed. 
 
 *Giving someone repository administrator rights*
 
-A proposal to give someone repository administrator rights must (as usual) have consensus, and the HF (as our representatives of the administrators of the haskell organization) must agree and enact this.
+A proposal to give someone repository administrator rights must (as usual) have consensus, and the HF (as our representatives of the administrators of the Haskell organization) must agree and enact this.
 
 ## Transparency
 
