@@ -158,7 +158,7 @@ Agenda:
 Minutes:
 - “Goto dependency definition” is ready for review
   - https://github.com/haskell/haskell-language-server/pull/3749
-- Releases were not discussed since 
+- Releases were not discussed since
   We decided to do issue triaging instead
 
 ## 20/09/2023
@@ -359,13 +359,13 @@ Minutes:
     - Test suite
     - GHC support
 
-### 28/06/2023
+## 28/06/2023
 
 * Write down the process for this meeting for the next time a new person needs to hold the chair.
 * Improve transparency of these meeting outcomes, why and how did we arrive at the WT contract and other expenses (I don’t think we have other expenses right now)
     * Maybe publish this meeting document
     * Publish short blogs to opencollective how we are using the funds
-        * Overlaps with the WT blog posts 
+        * Overlaps with the WT blog posts
 * Did NASA write us an email?
     * We should set up an official email address
     * Perhaps list the main contributors on the homepage
@@ -406,12 +406,12 @@ Minutes:
     * Where to store bindists? S3?
     * Maerwald creates a prototype
 
-### 14/06/2023
+## 14/06/2023
 
 * Fendor made a stack issue for better support: [https://github.com/commercialhaskell/stack/issues/6154](https://github.com/commercialhaskell/stack/issues/6154)
     * Some chat about stack supporting multiple home units
 
-### 31/05/2023
+## 31/05/2023
 
 * Welcome HSOC folks
 * Release 2.0.0.1 (disk usage issues)
@@ -438,7 +438,7 @@ Minutes:
 * WT contract renewal (blog post on the way: [https://www-staging.well-typed.com/staging-hls-wt-r8kdpi/blog/2023/05/hls-work/](https://www-staging.well-typed.com/staging-hls-wt-r8kdpi/blog/2023/05/hls-work/))
     * MPJ to send out message about it
 
-### 17/05/2023
+## 17/05/2023
 
 * Zurihac
     * Fendor and Zubin and Michael will be there
@@ -449,14 +449,14 @@ Minutes:
 * Plan Zurihac projects
 * MPJ write a GHC ticket about related locations for diagnostics
 
-### 03/05/2023
+## 03/05/2023
 
 * HSOC
     * Hopefully doing all three projects
 * MPJ update on LSP work
 * Should revisit easy issues for HSOC folks and Zurihac
 
-### 05/04/2023
+## 05/04/2023
 
 * HSoC
     * We have two in
@@ -475,7 +475,7 @@ Minutes:
 * 1.10 release retrospective
     * Had some issues with Hackage uploads
     * Issue with diffing against the previous version, because it was made off a branch
-    * Should try and do `cabal build haskell-language-server` from Hackage at the end 
+    * Should try and do `cabal build haskell-language-server` from Hackage at the end
     * Maybe just version everything identically?
         * Means we’ll end up with pointless releases of some packages that haven’t changed
         * But means that version bumping is very simple
@@ -487,16 +487,16 @@ Minutes:
     * Zubin has some release CI improvements coming
     * Difficulty with darwin as expected
 * HLS governance
-    * MPJ made an attempt at a descriptive document: 
+    * MPJ made an attempt at a descriptive document:
 
-### 08/03/2023
+## 08/03/2023
 
 Nobody turned up, MPJ and David had a chat.
 
 * Contributor's Workshop in Zurich
     * David would like to have some HLS content. Maybe ask Zubin/Pepe if they’d come and present
 
-### 08/02/2023
+## 08/02/2023
 
 * GSoC
     * Mentors: Zubin, Fendor, MPJ
@@ -545,7 +545,7 @@ Nobody turned up, MPJ and David had a chat.
         * Resolving disagreements
     * MPJ: also legitimacy
 
-### 11/01/2023
+## 11/01/2023
 
 * Github CI PR
     * Zubin: the gitlab CI works fine for me, but it would be simpler to just rely on one system
@@ -591,7 +591,7 @@ Nobody turned up, MPJ and David had a chat.
     * Julian: put AWS secrets in the HF bitwarden
     * Julian/someone else?: later? use cabal-cache in PR CI workflows
 
-### 14/12/2022
+## 14/12/2022
 
 * Release so we get binaries for new GHC versions
     * It’s been very slow and makes us look bad
@@ -604,7 +604,7 @@ Nobody turned up, MPJ and David had a chat.
         * We need >10G of cache space
         * Don’t cache on failure, so if a job fails and it was lacking in caching, then it will redo everything lots of times
     * Didn’t we get special treatment from github in the past?
-        * Pepe can ask Patrick 
+        * Pepe can ask Patrick
     * [https://github.com/haskell/haskell-language-server/actions/runs/3689923567](https://github.com/haskell/haskell-language-server/actions/runs/3689923567)
         * Longest Windows test job is 1h50m
             * Not great but not terrible either
@@ -640,10 +640,10 @@ Nobody turned up, MPJ and David had a chat.
     * Pepe: ask Patrick about our special github status
     * Fendor: check that the caching system is doing some thing sensible
 
-### 15/11/2022
+## 15/11/2022
 
 * GHC Medium-term priorities
-    * 
+    *
 * WT status update
     * Got the gitlab CI fixed up
     * Get existing patches merged
@@ -651,12 +651,12 @@ Nobody turned up, MPJ and David had a chat.
 * MHU & better multi-component support? Current status and is there anyone working on it?
     * Needs more support in Cabal, Matthew is working on it
 
-### 02/11/2022
+## 02/11/2022
 
 * Issues with flaky tests on CI
     * We don’t really have a lsp-test expert to help us out
 
-### 18/10/2022
+## 18/10/2022
 
 * Should we move off gitlab CI? (Julian)
     * [https://gist.github.com/hasufell/c26f6bb1897bf98ef73a48bb1cf9a9c4](https://gist.github.com/hasufell/c26f6bb1897bf98ef73a48bb1cf9a9c4)
@@ -724,7 +724,7 @@ Nobody turned up, MPJ and David had a chat.
     * Can we make the CPP less painful?
     * Current HLS still has big problems
 
-### 05/10/2022 (Issue triage meeting)
+## 05/10/2022 (Issue triage meeting)
 
 * Chat about supporting fewer versions of GHC
     * David is pro
@@ -735,7 +735,7 @@ Nobody turned up, MPJ and David had a chat.
 * Extract function code action
     * Might get done at MuniHac
 
-### 21/09/2022
+## 21/09/2022
 
 * Zubin: can we remove snippets
     * It’s a bit unreliable
@@ -758,22 +758,22 @@ Nobody turned up, MPJ and David had a chat.
 * Multiple home units
     * Zubin has done some work for hie-bios
     * Fendor has done some work in cabal, thinks there may need to be some redesign needed
-    * 
+    *
 * Michael: Plugin tiers
 * Release retro
     * More CI jobs
         * Julian has done something
-    * 
+    *
 * LSP Types rewrite
     * Haskell code generation
         * [https://hackage.haskell.org/package/haskell-generate](https://hackage.haskell.org/package/haskell-generate) (seems abandoned though)
         * [https://github.com/google/ghc-source-gen](https://github.com/google/ghc-source-gen)
 
-### 07/09/2022 (Issue triage meeting)
+## 07/09/2022 (Issue triage meeting)
 
 * Triaged all issues until now
 
-### 24/08/2022
+## 24/08/2022
 
 * Defining a core set of plugins (MPJ)
     * It would be useful so we could have a support status between “none” and “full” (all plugins; may never happen for some versions of GHC)
@@ -797,20 +797,20 @@ Nobody turned up, MPJ and David had a chat.
     * Lots of confusing discussion about locales for filepaths
 * Sync the progress of big PRs?
 
-### 10/08/2022 (Issue triage meeting)
+## 10/08/2022 (Issue triage meeting)
 
 * We triaged some issues
 * Some more ideas:
     * [https://github.com/haskell/haskell-language-server/issues/3086](https://github.com/haskell/haskell-language-server/issues/3086)
     * [https://github.com/haskell/haskell-language-server/issues/3087](https://github.com/haskell/haskell-language-server/issues/3087)
 
-### 27/07/2022
+## 27/07/2022
 
 Attendees: pepe, zubin, Matt, sloorush
 
 * Dumb WT work proposal written by MPJ: [https://docs.google.com/document/d/1Amz038212wOQn22ACXXO_JSI5LAzwgRJAefDEHTAyJw/edit](https://docs.google.com/document/d/1Amz038212wOQn22ACXXO_JSI5LAzwgRJAefDEHTAyJw/edit)
     * Pepe: looks good to me
-    * Pepe: could we extend it to cover more than one release? 
+    * Pepe: could we extend it to cover more than one release?
     * Zubin: we should decide on a release schedule
     * Pepe&Zubin: Tie the release schedule to GHC releases?
     * Matt: pay WT to automate HLS releases even more, make it easier
@@ -818,7 +818,7 @@ Attendees: pepe, zubin, Matt, sloorush
     * Zubin: need to give access to upload to Haskell.org to release maintainer
         * Pepe: use a Github secret to store it and make it available to the script
 
-### 13/07/2022 (Issue Triaging Meeting)
+## 13/07/2022 (Issue Triaging Meeting)
 
 Attendees: michael pj, fendor, maerwald, ailrun
 
@@ -842,7 +842,7 @@ Minutes: (reproduced, might be inaccurate)
         * [status: blocked](https://github.com/haskell/haskell-language-server/labels/status%3A%20blocked%20upstream) (Not actionable, because blocked by upstream/GHC etc.)
         * [status: in discussion (](https://github.com/haskell/haskell-language-server/labels/status%3A%20in%20discussion)Not actionable, because discussion is still ongoing or there's no decision yet)
         * [status: needs info](https://github.com/haskell/haskell-language-server/labels/status%3A%20needs%20info) (Not actionable, because there's missing information)
-        * [status: needs triage](https://github.com/haskell/haskell-language-server/labels/status%3A%20needs%20triage) 
+        * [status: needs triage](https://github.com/haskell/haskell-language-server/labels/status%3A%20needs%20triage)
     * Type Labels:
         * [type: enhancement (](https://github.com/haskell/haskell-language-server/labels/type%3A%20enhancement)New feature or request)
         * [type: support (](https://github.com/haskell/haskell-language-server/labels/type%3A%20support)User support tickets, questions, help with editor setup etc.)
@@ -850,7 +850,7 @@ Minutes: (reproduced, might be inaccurate)
     * CI Label
         * [CI (](https://github.com/haskell/haskell-language-server/labels/CI)Continuous integration, for all CI related issues)
     * Guidance
-        * [level: easy (](https://github.com/haskell/haskell-language-server/labels/level%3A%20easy)The issue is suited for beginners) 
+        * [level: easy (](https://github.com/haskell/haskell-language-server/labels/level%3A%20easy)The issue is suited for beginners)
             * We have to be careful here to not accidentally mark hard issues as easy, so we don’t discourage new contributors
         * [level: hard](https://github.com/haskell/haskell-language-server/labels/level%3A%20hard) (This issue is not suited for beginners)
     * Priority
@@ -868,11 +868,11 @@ Proposal: We always have to assign both, status and type labels to each issue.
 
 Outcomes:
 
-* Renamed old Labels with an “old_” prefix 
+* Renamed old Labels with an “old_” prefix
 * Deleted unused labels we don’t think are helpful
 * Started migrating old labels (e.g. prefixed with “old_”) to the new labelling style
 
-### 29/06/2022
+## 29/06/2022
 
 Agenda:
 
@@ -898,7 +898,7 @@ Minutes:
             * Getting the exactprint stuff working
         * Scope of paid work doesn’t cover all the plugins?
             * Maybe we could pay for this
-            * Not all plugins are “core”/doable, e.g. formatters 
+            * Not all plugins are “core”/doable, e.g. formatters
     * Zubin: fixing up test suite and CI failures
         * Dealing with flaky/disabled tests
         * Bryjan from HF has been doing some stuff on GHC CI
@@ -945,7 +945,7 @@ Minutes:
     * MPJ: come up with a draft proposal for WT to do some work
 
 
-### 01/06/2022
+## 01/06/2022
 
 Agenda:
 
@@ -1016,7 +1016,7 @@ Minutes:
         * [https://github.com/haskell/haskell-language-server/pull/2047](https://github.com/haskell/haskell-language-server/pull/2047)
         * Explore the possibility of a hook-based approach
 * Zurihac
-    * Matthew, Fendor, and Michael are going 
+    * Matthew, Fendor, and Michael are going
 * Issue tracker
     * Lots of setup and cradle issues
     * Issue triage is a problem
