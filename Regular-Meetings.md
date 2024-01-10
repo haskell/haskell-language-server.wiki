@@ -8,6 +8,143 @@ For the general meeting the chair should establish an agenda (either in advance 
 
 ## Meeting minutes
 
+## 10/01/2024
+
+**Chair**: MPJ
+
+**Attendees**: MPJ, Zubin, Fendor, Nathan
+
+**Agenda**:
+
+- MHU
+- GSoC ideas
+- Release for 9.6.4
+- PRs to review
+  - https://github.com/haskell/haskell-language-server/pulls?q=is%3Apr+is%3Aopen+label%3A%22status%3A+needs+review%22
+- Test suite refactoring update
+- LSP scheduling and canceling
+- Exactprint
+- Cabal release
+- Call for plugin maintainers
+
+**Minutes**:
+
+- MHU
+  - Next HLS release will have it in
+  - Can ask people to test by building cabal HEAD
+    - `ghcup compile` works? Nope
+    - `ghcup install cabal --force -u https://github.com/haskell/cabal/releases/download/cabal-head/cabal-head-Linux-x86_64.tar.gz head`
+  - Works for macos and windows, too
+- GSOC ideas
+  - https://github.com/haskell/haskell-language-server/issues/3935
+- Release
+  - This week ideally
+- Testing
+  - Another test suite library seems unnecessary
+  - More parallelism would be nice
+  - Splitting the test job is still viable, need to batch the components
+- LSP scheduling
+- Exactprint patch up this week
+- Cabal release
+  - Plans for 3.10.3 in the next weeks but no 3.12, yet
+    - `cabal path` command is a roadblocker for 3.12 due to UX considerations
+    - See cabal meeting protocol https://hackmd.io/mQjghm2zRgWgcyD4XKhBqA?edit
+- Call for maintainers
+  - Fendor write something up to call for people
+
+## 13/12/2023
+
+**Chair**: MPJ
+
+**Attendees**: MPJ, Zubin
+
+**Agenda**:
+
+- Release status
+- 9.8 support
+- Exactprint
+- MHU
+- What else WT is up to
+
+**Minutes**:
+- Release
+  - 2.5 is out
+  - Julian built FreeBSD bindists
+  - Recommended channel is updated
+  - Will be a new GHC version in January
+- 9.8 support
+  - Zubin has an exactprint patch
+  - Might be a lot of exactprint changes in 9.10
+  - Some remaining allow-newers, might be able to get rid of them
+- MHU
+  - Would be nice to get some pre-release testing
+  - Maybe write a WT blog post?
+  - Need a cabal release
+    - Zubin ask Matt what’s up
+- Other WT stuff
+  - 9.8 support
+  - Test suite
+    - Pick up Fendor’s work?
+  - Nothing more to do with implicit-hie right now
+  - Better cradle failure diagnostics? Structured diagnostics for hie-bios
+    - Maybe progress reporting for hie-bios?
+
+## 15/11/2023
+
+**Chair**: MPJ
+
+**Attendees**: MPJ, fendor, Zubin
+
+**Agenda**:
+
+- Release HLS 2.4.0.1
+- Head.hackage, how to use in the future
+- Stan plugin
+- New Label “status: needs review”
+- Stack CI is on CircleCI
+- Multiple home units status
+- PRs needing attention
+
+**Minutes**:
+
+- Release
+  - 9.4.8 binaries
+  - M message Julian to talk about release
+- Head.hackage
+  - Next time try to have PRs for all the patches we need, use source-repository-packages to pull them in, so we can see the list of things we’re relying on and we know there are PRs in flight
+- Stan
+  - Sure why not
+  - Need to add the submitter to the repo so they can be in codeowners
+- Needs review
+  - Useful to indicate if something is ready to review even if it has e.g. CI issues
+- Notes plugin
+  - Maybe doesn't pull its weight, but we have a relatively relaxed policy so far
+  - Nice to have an example of adding a go to def rule
+  - Maybe it should be disabled by default? Encourage GHC devs to try it out
+- CircleCI
+  - MPJ might port it if bored
+  - Might push our cache usage up with could be bad
+- Multiple home units
+  - Implicit cradle stuff is in HLS
+  - Can remove the stuff from hie-bios
+  - Very close to it “just working”
+  - checkProject is now misnamed, it checks the component, but won’t load all the components in the project
+  - Could have some more configuration options
+    - checkComponent
+    - checkPackage
+    - checkProject
+    - M make an issue
+- WT stuff
+  - Multiple home units
+  - Compatibility stuff
+    - Fixing plugins that need exactprint
+  - Test improvements
+- Propose dropping 9.0 ahead of schedule
+  - Not widely used
+  - Would simplify our CPP
+- Mergify issues
+  - Doesn’t work well because the CI is not reliably green, and then it ignores the PR
+
 ## 18/10/2023
 
 Chair: fendor
