@@ -6,7 +6,131 @@ Attendance is open, contact the [[chair|Roles]] for an invite.
 In the meetings, the agenda is discussed, followed by triaging issues and discussing open PRs, potentially reviewing them if time permits.
 For the meeting the chair should establish an agenda (either in advance or at the start) and take minutes in this doc.
 
-## Meeting minutes
+# Meeting minutes
+
+## 06/03/2024
+
+**Chair**: Fendor
+
+**Attendees**: Fendor, Milky, Zubin, Patrick
+
+**Agenda**:
+* No agenda
+* Release HLS 2.7.0.0
+
+**Minutes**:
+* Release 2.7.0.0 is done
+  * Only minor hiccups
+* Issue triaging
+
+## 21/02/2024
+
+**Chair**: MPJ
+
+**Attendees**: MPJ, Jose, Patrick, Jan, Elodie
+
+**Agenda**:
+
+* WT contract
+* GSoC
+* Go to dependency definition
+* Zurihac tooling workshop
+* Renaming generated stuff
+
+**Minutes**:
+* WT contract
+  * Things we might want WT to focus on
+    * Release management as unusual
+    * Flaky ghcide tests
+    * Reviewing work on hls-graph
+  * MPJ draft agreement
+* GSoC
+  * Elodie might want to mentor
+* Go to dependency definition
+  * 2 main issues
+    * Some refactoring, can delay
+    * GHC 9.8 conflict fixing
+  * MPJ proposal for doing things differently
+    * Too much work, too late to switch
+  * We can check with Zubin to see what he wants
+  * Elodie maybe start work in March
+  * MPJ write issue about “let it fail”
+  * Jan might help out with the PR
+* Workshop
+* Generated stuff
+  * Probably sensible to just filter out generated stuff in the short term
+  * https://github.com/microsoft/language-server-protocol/issues/1904
+* SemanticTokens delta PR
+  * Still unclear what to do
+  * We can move forward and just write a clear comment
+
+## 07/02/2024
+
+**Chair**: MPJ
+
+**Attendees**: MPJ, Fendor, Zubin, Jan Hrcek
+
+**Agenda**:
+* ZuriHac
+* Meeting schedule change
+* WT contract renewal
+* Release for ghcide-test-utils, #3994
+
+**Minutes**:
+* ZuriHac
+  * Haskell Tools workshop
+  * M asked to talk about HLS
+  * Unclear if Zubin is coming
+  * Fendor is going to go
+  * Might only arrive one day before
+  * Maybe we can do HLS on day 2
+  * Look for good Zuirhac issues
+  * Might have some keen people after the workshop
+* Meeting schedule
+  * Move 1 hr later
+  * Make the issue triage meeting a generic meeting
+* WT contract
+  * Last tranche got sucked up a lot with release management
+  * WT multi-home-unit blog post
+  * Ghcide test suite audit
+* Releases
+  * Should we even build binaries?
+    * Still useful to retain knowledge
+    * Can at least simplify
+* Ghcide-test-utils issue
+  * Zubin will fix
+* GSOC
+  * Zubin write proposal for structured diagnostics
+* Fake ghc dependency is annoying
+  * Can we just use the GLASGOW_HASKELL macro as a proxy?
+
+## 24/01/2024
+
+**Chair**: MPJ
+**Attendees**: MPJ, Fendor
+**Agenda**:
+* Issue triage
+* GSoC
+
+**Minutes**:
+LSP config issue
+Runners issue
+GHCup and releases
+Issues with the vanilla channel
+MPJ: I think we should just accept that we have to wait and see what Juilan does
+MPJ: build everything against vanilla like Julian wants, it’s compatible with downloads.haskell.org, and ghcup vanilla
+MPJ: if there are problems with the setup we can just direct people to ghcup
+GSoC
+MPJ: I’ll write up inlay hints idea
+Zubin: write up go-to-implementation and misc; and structured diagnostics
+Fendor: talk to cabal folks and maybe make a proposal for cabal plugin; maybe improve test performance
+Idea for IOG folks
+Use fat interface files instead of core files
+Fault tolerant GHC pipeline
+Various GHC issues
+HLS plugins in one package
+People generally in favour
+
 
 ## 10/01/2024
 
@@ -147,15 +271,15 @@ For the meeting the chair should establish an agenda (either in advance or at th
 
 ## 18/10/2023
 
-Chair: fendor
+**Chair**: fendor
 
-Attendees: Nathan, Elodie
+**Attendees**: Nathan, Elodie
 
-Agenda:
+**Agenda**:
 - Release HLS 2.4.0.0
 - Release HLS 2.3.0.0
 
-Minutes:
+**Minutes**:
 - “Goto dependency definition” is ready for review
   - https://github.com/haskell/haskell-language-server/pull/3749
 - Releases were not discussed since
@@ -163,16 +287,16 @@ Minutes:
 
 ## 20/09/2023
 
-Chair: michaelpj
+**Chair**: michaelpj
 
-Attendees: michaelpj, nathan, david (left early), fendor, elodie, zubin, profpatsch
+**Attendees**: michaelpj, nathan, david (left early), fendor, elodie, zubin, profpatsch
 
-Agenda:
+**Agenda**:
 - The chat situation
 - Release CI is broken
 - Release 9.6.3
 
-Minutes:
+**Minutes**:
 - HF business
    - Secrets
      - Ailrun has access to add secrets
@@ -217,14 +341,14 @@ Minutes:
 
 ## 06/09/2023
 
-Chair: michaelpj
+**Chair**: michaelpj
 
-Attendees: michaelpj, fendor, nathan
+**Attendees**: michaelpj, fendor, nathan
 
-Agenda:
+**Agenda**:
 - Triage
 
-Minutes:
+**Minutes**:
 - Did triage
 - Chat situation
     - Seems like we need to commit to one platform
@@ -232,8 +356,8 @@ Minutes:
 
 ## 23/08/2023
 
-Chair: michaelpj
-Attendees: michaelpj, nathan, david, jana
+**Chair**: michaelpj
+**Attendees**: michaelpj, nathan, david, jana
 
 Agenda
 - HSOC project status
@@ -241,7 +365,7 @@ Agenda
 - Release
     - What’s going on with the client settings rule?
 
-Minutes:
+**Minutes**:
 - HSOC
     - Nathan
         - A few PRs to finish, want to get to benchmarking
@@ -271,10 +395,10 @@ Minutes:
 
 ## 09/8/2023
 
-Chair: michaelpj
-Attendees: fendor, michaelpj,nathan, milky
+**Chair**: michaelpj
+**Attendees**: fendor, michaelpj,nathan, milky
 
-Agenda:
+**Agenda**:
 - Triage
     - Did triage
 - Release
@@ -287,11 +411,11 @@ Agenda:
 
 ## 26/07/2023
 
-Chair: michaelpj
+**Chair**: michaelpj
 
-Attendees: fendor, michaelpj, zubin, elodie, nathan, milky, christiansen
+**Attendees**: fendor, michaelpj, zubin, elodie, nathan, milky, christiansen
 
-Agenda:
+**Agenda**:
 - Ailrun has access to twitter email account, do we want to take ownership of that email address
     - Proposal: Add Ailrun to Bitwarden, then they can enter the email and password
 - HSOC project status
@@ -302,7 +426,7 @@ Agenda:
 - Release strategy, coordination between HLS and GHC
 - WT plans
 
-Minutes:
+**Minutes**:
 - Going to take over the email address
     - Fendor to tell david which email address to send bitwarden invite to
     - Twitter Account: https://twitter.com/IdeHaskell
@@ -806,7 +930,7 @@ Nobody turned up, MPJ and David had a chat.
 
 ## 27/07/2022
 
-Attendees: pepe, zubin, Matt, sloorush
+**Attendees**: pepe, zubin, Matt, sloorush
 
 * Dumb WT work proposal written by MPJ: [https://docs.google.com/document/d/1Amz038212wOQn22ACXXO_JSI5LAzwgRJAefDEHTAyJw/edit](https://docs.google.com/document/d/1Amz038212wOQn22ACXXO_JSI5LAzwgRJAefDEHTAyJw/edit)
     * Pepe: looks good to me
@@ -820,15 +944,15 @@ Attendees: pepe, zubin, Matt, sloorush
 
 ## 13/07/2022 (Issue Triaging Meeting)
 
-Attendees: michael pj, fendor, maerwald, ailrun
+**Attendees**: michael pj, fendor, maerwald, ailrun
 
-Agenda:
+**Agenda**:
 
 * What Labels do we actually need?
 * Cleanup old labels
 * Triage new issues
 
-Minutes: (reproduced, might be inaccurate)
+**Minutes**: (reproduced, might be inaccurate)
 
 * Goal: Remove fine-grained label tracking, as we don’t have the resources to keep them up-to-date.
     * What labels are unnecessary, redundant, etc…: [https://docs.google.com/document/d/14moRnBSKkbw1MrmYTPi36Z3K7YathgvtyVwzJplWqEg/edit](https://docs.google.com/document/d/14moRnBSKkbw1MrmYTPi36Z3K7YathgvtyVwzJplWqEg/edit)
@@ -874,7 +998,7 @@ Outcomes:
 
 ## 29/06/2022
 
-Agenda:
+**Agenda**:
 
 * David: affiliating with the HF
 * Michael: results of funding allocation poll
@@ -882,7 +1006,7 @@ Agenda:
     * Admin link: [https://xoyondo.com/op/sNpC1hJ1PCeixEb/yNJyqe4XJh](https://xoyondo.com/op/sNpC1hJ1PCeixEb/yNJyqe4XJh)
 * Issue triage meeting
 
-Minutes:
+**Minutes**:
 
 * HLS affiliating with HF
     * Zubin: we already did it?
@@ -947,13 +1071,13 @@ Minutes:
 
 ## 01/06/2022
 
-Agenda:
+**Agenda**:
 
 * Say hi to each other
 * Welcome GSOC students
 * Discuss plans for Zurihac?
 
-Minutes:
+**Minutes**:
 
 * Popular issues
     * [https://github.com/haskell/vscode-haskell/issues/520](https://github.com/haskell/vscode-haskell/issues/520)
