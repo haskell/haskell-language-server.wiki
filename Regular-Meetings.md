@@ -3,8 +3,8 @@
 We have a bi-weekly meeting.
 Attendance is open, contact the [[chair|Roles]] for an invite.
 
-The meetings alternate between a general meeting and an issue/PR triage meeting.
-For the general meeting the chair should establish an agenda (either in advance or at the start) and take minutes in this doc.
+In the meetings, the agenda is discussed, followed by triaging issues and discussing open PRs, potentially reviewing them if time permits.
+For the meeting the chair should establish an agenda (either in advance or at the start) and take minutes in this doc.
 
 ## Meeting minutes
 
