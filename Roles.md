@@ -3,10 +3,10 @@
 See the [[governance doc|Governance]] for what these mean.
 
 - Chair: @michaelpj
-- Release manager:
-  - @hasufell
-  - Backup release manager: @wz1000
+- Release managers:
+  - @fendor, @wz1000
+  - The release managers alternate on each release
 - Representatives:
-  - HF: @david-christiansen
-  - GHC team: @mpickering, @wz1000
+  - HF: @jmct
+  - GHC team: @wz1000
   - GHCUp: @hasufell
